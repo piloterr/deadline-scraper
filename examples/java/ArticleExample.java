@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/");
+        String query = "query=" + enc("https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/deadline/article?" + query))

@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/");
+    "query=" + Uri.EscapeDataString("https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/deadline/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

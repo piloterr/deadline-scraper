@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/',
+    'query' => 'https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/deadline/article?' . $params);

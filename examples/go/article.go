@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/")
+	params.Set("query", "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/deadline/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

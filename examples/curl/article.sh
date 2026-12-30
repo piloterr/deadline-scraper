@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/deadline/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/
+  --data-urlencode query=https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/

@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/deadline/article")
-uri.query = URI.encode_www_form('query' => 'https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/')
+uri.query = URI.encode_www_form('query' => 'https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

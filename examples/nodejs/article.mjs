@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+  "query": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/deadline/article?${params}`, {
